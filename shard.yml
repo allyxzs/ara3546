@@ -1,0 +1,10 @@
+name: ara3546
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Landscape Photography Light Calculator — works the light for landscape frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3546, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3546:
+    main: src/main.cr
