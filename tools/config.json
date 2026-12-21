@@ -1,0 +1,33 @@
+{
+ "n": 3546,
+ "name": "Landscape Photography Light Calculator",
+ "function": "works the light for landscape frames: exposure value, ISO stops and equivalent aperture/shutter pairs",
+ "palette": "#2dd4bf",
+ "layout": "split",
+ "port": 35460,
+ "defaults": [
+  11.0,
+  60.0,
+  100.0,
+  0.0
+ ],
+ "result": [
+  12.83,
+  0.0,
+  113.44,
+  5.39
+ ],
+ "inputs": [
+  "Aperture (f-number)",
+  "Shutter (1/x s, enter x)",
+  "ISO",
+  "ND filter (stops)"
+ ],
+ "outputs": [
+  "Exposure value EV (ISO 100)",
+  "ISO stops above 100",
+  "Equivalent shutter at f/8 (1/x)",
+  "Equivalent aperture at 1/250 (f)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#2dd4bf\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#2dd4bf\" opacity=\".7\"/></svg>"
+}
